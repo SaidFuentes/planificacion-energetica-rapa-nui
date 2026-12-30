@@ -1,180 +1,104 @@
+
 # Planificación de la expansión energética y estrategias de mitigación para la descarbonización de Rapa Nui
+
+Memoria de Ingeniería Civil Eléctrica  
+Universidad de Chile  
+Said Fuentes
 
 ## Descripción
 
-Repositorio asociado a una memoria de Ingeniería Civil
-Eléctrica de la Universidad de Chile, orientada al análisis
-de la expansión del sistema eléctrico de Rapa Nui y su
-descarbonización mediante la integración de energías
-renovables, almacenamiento energético y medidas de
-electrificación de usos finales.
+Modelamiento de la expansión del sistema eléctrico de Rapa Nui para los años 2025, 2030, 2040 y 2050, considerando la incorporación de generación fotovoltaica, sistemas de almacenamiento y medidas de electrificación de usos finales.
 
-El modelamiento se basa en PyPSA-Island, desarrollado
-originalmente por Vicente Sepulveda, y contempla adaptaciones
-específicas para el sistema eléctrico de Rapa Nui.
+El modelo se basa en [PyPSA-Island](https://github.com/VicenteSF-git/PyPSA-Island), desarrollado por Vicente Sepúlveda Figueroa. La versión de referencia del repositorio original corresponde al commit `d5650f6`.
 
-Repositorio original:
-https://github.com/VicenteSF-git/PyPSA-Island
+Las adaptaciones para Rapa Nui comprenden la configuración técnica y económica del sistema, la preparación de perfiles de demanda, la evaluación de restricciones de emisiones y el análisis de resultados.
 
-La versión de referencia del código original corresponde
-al commit d5650f6 del repositorio clonado inicialmente.
-
-## Contribuciones de la memoria
-
-- Configuración técnica y económica del sistema eléctrico
-  de Rapa Nui.
-- Modelamiento de la demanda eléctrica tendencial.
-- Incorporación de perfiles horarios de electrificación.
-- Evaluación de escenarios con restricciones de emisiones.
-- Diagnóstico de escenarios infactibles.
-- Determinación de la máxima descarbonización factible.
-- Sensibilidades de capacidad fotovoltaica.
-- Generación de figuras y tablas de la investigación.
-
-## Estructura
+## Archivos principales
 
 | Archivo o directorio | Descripción |
 |---|---|
-| `config.py` | Configuración original de PyPSA-Island |
-| `config_vicente.py` | Configuración utilizada en las simulaciones de la memoria |
-| `input_rapa_nui_tendencial/` | Datos para la preparación de la demanda |
-| `input_rapa_nui_v3/` | Entradas definitivas de las simulaciones V4 |
-| `calcular_factores.py` | Cálculo de factores de demanda |
-| `crear_perfil_acs.py` | Construcción del perfil ACS |
-| `preparar_demanda_mitigacion.py` | Preparación de perfiles de electrificación |
-| `preparar_demanda_conjunta.py` | Preparación del escenario conjunto ALL |
-| `run_escenarios_v4.py` | Simulaciones definitivas |
-| `maxima_descarbonizacion_bess_libre.py` | Máxima reducción factible de emisiones |
-| `sensibilidad_fotovoltaica.py` | Sensibilidades de capacidad FV |
-| `graficar_resultados_memoria.py` | Figuras de metodología y resultados |
-| `generar_anexos_memoria.py` | Tablas y figuras complementarias |
-| `environment.yml` | Entorno computacional de referencia |
+| `config.py` | Código original del modelo. |
+| `config_vicente.py` | Módulo de configuración utilizado en las simulaciones de la memoria. |
+| `input_rapa_nui_tendencial/` | Datos para la preparación de demanda. |
+| `input_rapa_nui_v3/` | Datos de entrada definitivos. |
+| `run_escenarios_v4.py` | Ejecución de escenarios de planificación. |
+| `maxima_descarbonizacion_bess_libre.py` | Evaluación de máxima reducción factible de emisiones. |
+| `sensibilidad_fotovoltaica.py` | Análisis de sensibilidad de capacidad fotovoltaica. |
+| `graficar_resultados_memoria.py` | Generación de figuras de metodología y resultados. |
+| `generar_anexos_memoria.py` | Generación de tablas y figuras complementarias. |
+| `traspaso_memoria_resultados_V4/` | Resultados consolidados y planillas de evaluación de las medidas de mitigación. |
 
-El código y los casos de estudio originales se mantienen
-como parte de la estructura heredada de PyPSA-Island.
+## Escenarios
 
-## Entorno computacional
+- BAU: demanda eléctrica tendencial.
+- EV: electromovilidad.
+- IND: cocción por inducción.
+- ACS: calentamiento de agua sanitaria mediante bombas de calor.
+- ALL: incorporación conjunta de las medidas anteriores.
 
-Crear el entorno Conda:
+Se consideran metas de reducción de emisiones eléctricas del 0 %, 50 % y 100 % respecto de 2025. Los escenarios sin restricciones de emisiones se identifican mediante los sufijos `_00` o `_base`, según la nomenclatura de los archivos de entrada.
+
+## Entorno de trabajo
+
+Desde la raíz del repositorio:
 
 ```bash
 conda env create -f environment.yml
 conda activate pypsa-isolated
 ```
 
-La reproducción de las simulaciones requiere disponer del
-solucionador correspondiente y de los archivos de entrada
-y recursos meteorológicos utilizados en el estudio.
+Las simulaciones requieren un solucionador compatible y los datos meteorológicos ERA5 utilizados para obtener los perfiles de disponibilidad renovable mediante atlite. El año meteorológico de referencia es 2025.
 
-## Escenarios
+## Ejecución
 
-Se consideran cinco familias de escenarios:
-
-- BAU: demanda eléctrica tendencial.
-- EV: incorporación de electromovilidad.
-- IND: incorporación de cocción por inducción.
-- ACS: electrificación del calentamiento de agua sanitaria
-  mediante bombas de calor.
-- ALL: incorporación conjunta de las tres medidas.
-
-Se evalúan restricciones de reducción de emisiones del
-0 %, 50 % y 100 %, considerando los años 2025, 2030,
-2040 y 2050.
-
-La nomenclatura `_00` corresponde a escenarios sin
-restricción de reducción de emisiones. En algunos archivos
-internos se conserva la denominación `_base`.
-
-## Ejecución de las simulaciones
-
-Validación de las entradas del escenario tendencial:
+Validación de datos de entrada:
 
 ```bash
 python run_escenarios_v4.py --scenario BAU_base --solo-validar
 ```
 
-Ejecución del escenario tendencial:
+Simulación del escenario tendencial:
 
 ```bash
 python run_escenarios_v4.py --scenario BAU_base
 ```
 
-Ejemplo de ejecución con restricción de emisiones:
+Simulación de un escenario con restricción de emisiones:
 
 ```bash
 python run_escenarios_v4.py --scenario EV_50
 ```
 
-Para ejecutar únicamente la planificación principal,
-sin diagnósticos complementarios de infactibilidad:
-
-```bash
-python run_escenarios_v4.py --scenario EV_50 --solo-principal
-```
-
-Los resultados se generan en `output_v4/`.
-
-## Máxima descarbonización factible
+Máxima descarbonización factible sin energía no suministrada:
 
 ```bash
 python maxima_descarbonizacion_bess_libre.py --scenario BAU_base
 ```
 
-Los resultados se generan en
-`output_frontera_co2_bess_libre/`.
-
-Esta evaluación busca determinar la máxima reducción
-factible de emisiones manteniendo el abastecimiento
-íntegro de la demanda eléctrica.
-
-## Sensibilidad fotovoltaica
+Sensibilidad de capacidad fotovoltaica:
 
 ```bash
 python sensibilidad_fotovoltaica.py --scenario BAU_base --fv-total 25 30 35
 python sensibilidad_fotovoltaica.py --scenario ALL_base --fv-total 25 30 35
 ```
 
-Los resultados se generan en `output_sensibilidad_fv/`.
+## Resultados
 
-## Visualización de resultados
+En `traspaso_memoria_resultados_V4/` se encuentran:
 
-Generación de figuras de metodología y resultados:
+- `01_resultados_V4/`: resultados consolidados de las simulaciones.
+- `02_sensibilidades/`: resultados de sensibilidad fotovoltaica.
+- `03_planillas_medidas/`: evaluación energética, económica y ambiental de las medidas de mitigación.
+
+Los archivos horarios completos no se incluyen en el repositorio debido a su tamaño. Su disponibilidad es necesaria para reproducir las figuras y auditorías que utilizan series horarias de despacho.
+
+Los scripts de posprocesamiento se ejecutan mediante:
 
 ```bash
-python graficar_resultados_memoria.py --capitulo todos
-```
-
-Generación de tablas y figuras de anexos:
-
-```bash
+python graficar_resultados_memoria.py
 python generar_anexos_memoria.py
 ```
 
-Ambos scripts requieren los resultados definitivos V4 y
-los archivos complementarios empleados en la investigación.
+## Documentación del modelo original
 
-## Disponibilidad de datos y reproducibilidad
-
-Los resultados de simulaciones de gran tamaño y los
-paquetes de respaldo no se incorporan automáticamente
-al repositorio.
-
-Algunos datos y archivos complementarios pueden estar
-sujetos a restricciones de acceso o confidencialidad.
-
-La reproducción exacta de las figuras de la memoria
-requiere las exportaciones originales V4, incluyendo
-los resultados horarios y los archivos consolidados.
-
-## Autoría
-
-El código base corresponde al desarrollo original de
-PyPSA-Island.
-
-Las adaptaciones, configuraciones específicas para
-Rapa Nui, procedimientos de simulación y análisis de
-resultados corresponden al desarrollo de la memoria.
-
-La distribución del código y los datos queda sujeta
-a las autorizaciones y condiciones aplicables a sus
-respectivos autores y proveedores.
+Se conserva la [documentación original de PyPSA-Island](docs/README_original_PyPSA_Island.md), junto con el código y los casos de estudio heredados del repositorio de referencia.
