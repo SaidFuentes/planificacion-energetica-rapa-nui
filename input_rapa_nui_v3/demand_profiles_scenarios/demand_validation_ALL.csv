@@ -1,0 +1,2 @@
+demand_type,zone,source,rows,annual_total_mwh,monthly_total_mwh_sum,mean_mw,min_mw,max_mw
+electricity,hanga_roa,csv,8760,36671.05359741085,36671.05359741084,4.186193333037768,3.1180003424191964,5.47174849331984

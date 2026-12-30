@@ -1,0 +1,11 @@
+parameter,value,enabled,description,source
+slack_cost_per_mwh,1000000,TRUE,Penalty for unserved electricity demand,Thesis methodological assumption
+currency,USD,TRUE,Model currency,Case convention
+currency_year,2025,TRUE,Reference currency year,Case convention
+annual_external_demand_mwh,14454,TRUE,Electricity sold to external customers,SASIPA 2025
+demand_reference_year,2025,TRUE,Observed demand reference year,SASIPA 2025
+reported_generation_mwh,17985,TRUE,Total observed electricity generation,SASIPA 2025
+reported_internal_consumption_mwh,1490,TRUE,Internal electricity consumption,SASIPA 2025
+network_loss_fraction,0.1134834584,TRUE,Equivalent electricity network losses,SASIPA 2025
+h2_lhv_mwh_per_ton,33.33,TRUE,Hydrogen lower heating value,Original model
+vre_time_zone,Pacific/Easter,TRUE,Local clock time,Model assumption

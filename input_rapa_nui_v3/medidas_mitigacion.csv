@@ -1,0 +1,13 @@
+measure,year,zone,delta_mwh
+EV,2025,hanga_roa,0
+EV,2030,hanga_roa,354.41
+EV,2040,hanga_roa,931.33
+EV,2050,hanga_roa,1468.44
+IND,2025,hanga_roa,0
+IND,2030,hanga_roa,69.52
+IND,2040,hanga_roa,156.42
+IND,2050,hanga_roa,243.31
+ACS,2025,hanga_roa,0
+ACS,2030,hanga_roa,57.93
+ACS,2040,hanga_roa,144.83
+ACS,2050,hanga_roa,260.69

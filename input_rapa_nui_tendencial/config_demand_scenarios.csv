@@ -1,0 +1,5 @@
+scenario,year,zone,component,enabled,growth_factor,annual_energy_mwh,unit_count,energy_per_unit_kwh_per_year,profile_type,demand_type,source
+BAU_base,2025,hanga_roa,base_load,True,1.194665068185224,15944.0,,,base_load,electricity,SASIPA 2025
+BAU_base,2030,hanga_roa,base_load,True,1.4800438333583097,19752.665,,,base_load,electricity,BID projection
+BAU_base,2040,hanga_roa,base_load,True,2.082098330389346,27859.799,,,base_load,electricity,BID projection
+BAU_base,2050,hanga_roa,base_load,True,2.6718751685898394,35658.846,,,base_load,electricity,BID projection

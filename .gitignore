@@ -20,3 +20,16 @@ data_NZ/
 # Legacy explicit ignore kept for compatibility
 punta_arenas_2019.nc
 data/respaldo_nc/
+
+# Registros locales de simulaciones
+*.log
+
+# Configuracion local del editor
+.vscode/
+
+# Respaldos y paquetes de transferencia
+/traspaso_memoria_resultados_V4.zip
+/traspaso_memoria_resultados_V4/
+
+# Configuraciones preliminares
+/input_rapa_nui_v3/general_prueba_sin_correccion.csv

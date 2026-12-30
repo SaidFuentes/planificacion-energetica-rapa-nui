@@ -1,0 +1,16 @@
+scenario,demand_profile,co2_reduction_pct,cap_mode
+BAU_base,BAU_base,0,none
+BAU_50,BAU_base,50,pending
+BAU_100,BAU_base,100,pending
+EV_00,EV,0,none
+EV_50,EV,50,pending
+EV_100,EV,100,pending
+IND_00,IND,0,none
+IND_50,IND,50,pending
+IND_100,IND,100,pending
+ACS_00,ACS,0,none
+ACS_50,ACS,50,pending
+ACS_100,ACS,100,pending
+ALL_base,ALL,0,none
+ALL_50,ALL,50,pending
+ALL_100,ALL,100,pending

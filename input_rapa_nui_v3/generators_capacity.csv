@@ -1,0 +1,11 @@
+asset_id,generator,technology,zone,installed_capacity,p_min_mw,capacity_factor,available_from_year,earliest_commissioning_year,fixed_commissioning_year,commissioning_type,enabled,source_tech_count,source,cost_key
+diesel_mataveri_existing,diesel_existing,diesel,mataveri,4.088,0,,2025,,2025.0,fixed,True,6,SASIPA 2025 continuous operating capacity,diesel_existing
+solar_mataveri_existing,solar_existing,solar,mataveri,0.1,0,,2025,,2025.0,fixed,True,1,SASIPA 2025 rounded PV capacity,solar_existing
+solar_mataveri_committed,solar_committed,solar,mataveri,2.994,0,,2028,,2028.0,committed,True,1,BID SASIPA Mataveri PV project,solar_committed
+diesel_mataveri_candidate,diesel_candidate,diesel,mataveri,10.0,0,,2030,2030.0,,flexible,True,1,Planning upper bound,diesel_new
+wind_mataveri_candidate,wind_candidate,wind,mataveri,15.0,0,,2030,2030.0,,flexible,False,1,Excluded due to territorial restrictions,wind_new
+solar_mataveri_candidate_2040,solar_candidate,solar,mataveri,6.0,0,,2040,2040.0,,flexible,True,1,Gradual PV expansion assumption 2040,solar_new
+solar_mataveri_candidate_2050,solar_candidate,solar,mataveri,6.0,0,,2050,2050.0,,flexible,True,1,Gradual PV expansion assumption 2050,solar_new
+rooftop_hanga_roa_2030,rooftop_pv,rooftop_pv,hanga_roa,0.5,0,,2030,2030.0,,flexible,True,1,Thesis rooftop PV expansion assumption,rooftop_pv
+rooftop_hanga_roa_2040,rooftop_pv,rooftop_pv,hanga_roa,2.5,0,,2040,2040.0,,flexible,True,1,Thesis rooftop PV expansion assumption,rooftop_pv
+rooftop_hanga_roa_2050,rooftop_pv,rooftop_pv,hanga_roa,3.0,0,,2050,2050.0,,flexible,True,1,Thesis rooftop PV expansion assumption,rooftop_pv

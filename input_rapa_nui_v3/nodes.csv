@@ -1,0 +1,3 @@
+zone,annual_mean_mw,lat,lon,enabled,description,annual_demand_mwh,demand_reference_year,source
+hanga_roa,1.820091324,-27.1500,-109.4300,TRUE,Hanga Roa Aggregated demand node,15944,2025,SASIPA Memoria Corporativa 2025
+mataveri,0.0,-27.1655,-109.4304,TRUE,Cenral Electrica Aggregated generation node,0,2025,SASIPA 2025

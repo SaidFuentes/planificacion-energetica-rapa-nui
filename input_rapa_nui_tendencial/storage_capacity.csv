@@ -1,0 +1,10 @@
+asset_id,storage,technology,zone,installed_power_mw,p_nom_max_mw,max_hours,capital_cost,marginal_cost,efficiency_store,efficiency_dispatch,standing_loss,available_from_year,earliest_commissioning_year,fixed_commissioning_year,commissioning_type,enabled,source_tech_count,source,cost_key,cyclic_state_of_charge,capital_cost_2025,capital_cost_2030,capital_cost_2040,capital_cost_2050
+bess_2h_mataveri,bess_2h,bess,mataveri,0,10,2.0,98501.34,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE 2025 and NREL 2025,bess_2h,True,98501.34,89219.3,76401.24,66898.19
+bess_4h_mataveri,bess_4h,bess,mataveri,0,10,4.0,116371.69,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE 2025 and NREL 2025,bess_4h,True,116371.69,105405.67,90262.13,79035.02
+bess_6h_mataveri,bess_6h,bess,mataveri,0,10,6.0,131525.74,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE 2025 and NREL 2025,bess_6h,True,131525.74,119131.72,102016.17,89327.05
+bess_8h_mataveri,bess_8h,bess,mataveri,0,10,8.0,146679.8,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE extrapolation and NREL 2025,bess_8h,True,146679.8,132857.77,113770.2,99619.08
+bess_mataveri_committed,bess_committed,bess,mataveri,3,3,0.666666667,0.0,1,0.921954,0.921954,0,2028,,2028.0,committed,True,1,BID SASIPA Mataveri BESS project,bess_committed,True,,,,
+bess_2h_hanga_roa,bess_2h,bess,hanga_roa,0,10,2.0,123126.68,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE NREL CPUC 25 percent premium,bess_2h,True,123126.68,111524.12,95501.55,83622.74
+bess_4h_hanga_roa,bess_4h,bess,hanga_roa,0,10,4.0,145464.61,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE NREL CPUC 25 percent premium,bess_4h,True,145464.61,131757.09,112827.66,98793.77
+bess_6h_hanga_roa,bess_6h,bess,hanga_roa,0,10,6.0,164407.18,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE NREL CPUC 25 percent premium,bess_6h,True,164407.18,148914.65,127520.21,111658.81
+bess_8h_hanga_roa,bess_8h,bess,hanga_roa,0,10,8.0,183349.74,1,0.921954,0.921954,0,2030,2030.0,,flexible,True,1,CNE extrapolation NREL CPUC 25 percent premium,bess_8h,True,183349.74,166072.21,142212.75,124523.85

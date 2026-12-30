@@ -1,0 +1,47 @@
+technology,cost_key,year,base_year,capital_cost,marginal_cost,efficiency,co2_emissions,max_hours,efficiency_store,efficiency_dispatch,standing_loss,capital_cost_annual_change,marginal_cost_annual_change,co2_emissions_annual_change,unit,source
+diesel,diesel_existing,2025,2025,0.0,320,0.371,0.26676,,,,,0.0,0,0,USD/MW-yr and USD/MWh,Thesis expansion assumption
+solar,solar_existing,2025,2025,0.0,0,1.0,0.0,,,,,0.0,0,0,USD/MW-yr and USD/MWh,Thesis expansion assumption
+solar,solar_committed,2025,2025,0.0,0,1.0,0.0,,,,,0.0,0,0,USD/MW-yr and USD/MWh,Thesis expansion assumption
+diesel,diesel_new,2025,2025,53646.89,320,0.371,0.26676,,,,,0.0,0,0,USD/MW-yr and USD/MWh,Thesis expansion assumption
+wind,wind_new,2025,2025,142867.73,0,1.0,0.0,,,,,-0.012,0,0,USD/MW-yr and USD/MWh,Thesis expansion assumption
+solar,solar_new,2025,2025,82915.87,0,1.0,0.0,,,,,-0.018,0,0,USD/MW-yr and USD/MWh,Thesis expansion assumption
+rooftop_pv,rooftop_pv,2025,2025,130517.41,0,1.0,0.0,,,,,-0.018,0,0,USD/MW-yr and USD/MWh,Thesis rooftop PV assumption
+bess,bess_2h_mataveri,2025,2025,98501.34,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_2h_mataveri,2030,2030,89219.3,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_2h_mataveri,2040,2040,76401.24,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_2h_mataveri,2050,2050,66898.19,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_4h_mataveri,2025,2025,116371.69,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_4h_mataveri,2030,2030,105405.67,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_4h_mataveri,2040,2040,90262.13,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_4h_mataveri,2050,2050,79035.02,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_6h_mataveri,2025,2025,131525.74,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_6h_mataveri,2030,2030,119131.72,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_6h_mataveri,2040,2040,102016.17,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_6h_mataveri,2050,2050,89327.05,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE 2025 and NREL 2025
+bess,bess_8h_mataveri,2025,2025,146679.8,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation and NREL 2025
+bess,bess_8h_mataveri,2030,2030,132857.77,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation and NREL 2025
+bess,bess_8h_mataveri,2040,2040,113770.2,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation and NREL 2025
+bess,bess_8h_mataveri,2050,2050,99619.08,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation and NREL 2025
+bess,bess_mataveri_committed,2025,2025,0.0,1,1.0,0.0,0.666666667,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,BID SASIPA Mataveri BESS project
+bess,bess_mataveri_committed,2030,2030,0.0,1,1.0,0.0,0.666666667,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,BID SASIPA Mataveri BESS project
+bess,bess_mataveri_committed,2040,2040,0.0,1,1.0,0.0,0.666666667,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,BID SASIPA Mataveri BESS project
+bess,bess_mataveri_committed,2050,2050,0.0,1,1.0,0.0,0.666666667,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,BID SASIPA Mataveri BESS project
+bess,bess_2h_hanga_roa,2025,2025,123126.68,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_2h_hanga_roa,2030,2030,111524.12,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_2h_hanga_roa,2040,2040,95501.55,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_2h_hanga_roa,2050,2050,83622.74,1,1.0,0.0,2.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_4h_hanga_roa,2025,2025,145464.61,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_4h_hanga_roa,2030,2030,131757.09,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_4h_hanga_roa,2040,2040,112827.66,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_4h_hanga_roa,2050,2050,98793.77,1,1.0,0.0,4.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_6h_hanga_roa,2025,2025,164407.18,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_6h_hanga_roa,2030,2030,148914.65,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_6h_hanga_roa,2040,2040,127520.21,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_6h_hanga_roa,2050,2050,111658.81,1,1.0,0.0,6.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE NREL CPUC 25 percent premium
+bess,bess_8h_hanga_roa,2025,2025,183349.74,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation NREL CPUC 25 percent premium
+bess,bess_8h_hanga_roa,2030,2030,166072.21,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation NREL CPUC 25 percent premium
+bess,bess_8h_hanga_roa,2040,2040,142212.75,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation NREL CPUC 25 percent premium
+bess,bess_8h_hanga_roa,2050,2050,124523.85,1,1.0,0.0,8.0,0.921954,0.921954,0.0,0.0,0,0,USD/MW-yr and USD/MWh,CNE extrapolation NREL CPUC 25 percent premium
+electrolyzer,electrolyzer,2025,2025,90000.0,0,0.7,0.0,,,,,0.0,0,0,USD/MW-yr and USD/MWh,Punta Arenas planning assumption
+h2_fuel_cell,h2_fuel_cell,2025,2025,100000.0,0,0.55,0.0,,,,,0.0,0,0,USD/MW-yr and USD/MWh,Punta Arenas planning assumption
+hydrogen_storage,hydrogen_storage,2025,2025,2500.0,0,1.0,0.0,,,,0.0,0.0,0,0,USD/MWh-H2-yr and USD/MWh,Punta Arenas above-ground H2 tank assumption
